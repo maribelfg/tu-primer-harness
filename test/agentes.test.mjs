@@ -35,7 +35,8 @@ test('reglas que no se pueden perder', () => {
     'Si necesitas clonarlo, hazlo en una carpeta temporal nueva', 'Ni claves ni datos personales',
     'Enséñale las piezas antes de guardarlas', 'No cambies la skill de cierre ni el hook al copiarlos: tal cual.',
     'No toques los ajustes generales de su agente', 'una regla en el `AGENTS.md` es una petición; un hook es una garantía',
-    'El hook no funciona en un chat', 'la prueba va en una sesión nueva', 'Nunca pidas ni guardes claves',
+    'El hook no funciona en un chat', 'cada una con una frase que diga para qué sirve',
+    'un hook es una garantía, porque lo comprueba el programa antes de cada acción, no el modelo', 'la prueba va en una sesión nueva', 'Nunca pidas ni guardes claves',
     'Lo suyo no viaja.', 'nunca dentro de las piezas'])
     assert.ok(a.includes(t), `falta «${t}»`);
 });

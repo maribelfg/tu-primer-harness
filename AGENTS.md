@@ -47,8 +47,18 @@ Para ver cómo queda todo junto, mira [`ejemplo/`](ejemplo/): el harness de Luc�
    3. ¿Qué le tienes que repetir siempre a tu agente? (Formato, tono, idioma, «pregúntame antes de…».)
    4. ¿Qué tarea haces cada semana que te gustaría pedir con una frase? Y cuéntame cómo la haces, paso a paso.
    5. ¿Hay algo que tu agente no debería tocar nunca? (Una carpeta, un tipo de archivo, enviar cosas…)
-3. **Enséñale las piezas antes de guardarlas:** el `AGENTS.md` y la skill de su tarea, enteros. Espera su OK o sus
-   cambios. La skill de cierre y el hook no se cambian: le dices en una línea qué hace cada uno.
+3. **Enséñale las piezas antes de guardarlas,** una cada vez y cada una con una frase que diga para qué sirve:
+   - El `AGENTS.md`, entero: «es lo que tu agente lee al empezar cada sesión; así no le repites quién eres ni tus
+     reglas».
+   - La skill de su tarea, entera: «una skill es un procedimiento guardado que tu agente solo carga cuando se lo
+     pides; esta es tu tarea de cada semana, en una frase».
+   - La skill de cierre: «tu harness mejora con el uso; al decir “cerramos”, te propone reglas nuevas a partir de lo
+     que le has corregido».
+   - El hook: «una regla en el `AGENTS.md` es una petición, y el modelo se la puede saltar; un hook es una garantía,
+     porque lo comprueba el programa antes de cada acción, no el modelo. Este para a tu agente antes de tocar un
+     archivo de claves».
+
+   Espera su OK o sus cambios en el `AGENTS.md` y en la skill de su tarea. La skill de cierre y el hook no se cambian.
 4. **Guárdalas** donde toque según tu caso:
    - **Si eres Claude Code:** en su carpeta, `AGENTS.md`; un `CLAUDE.md` con una sola línea, `@AGENTS.md`, para que
      Claude Code lo lea (si ya tiene uno, propón añadir esa línea arriba); las skills en
