@@ -1,0 +1,14 @@
+{
+  "name": "tu-primer-harness",
+  "version": "0.1.0",
+  "description": "Una entrevista corta con tu agente que te deja montado tu primer harness: un AGENTS.md con tus reglas, dos skills y un hook que protege tus claves.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/tu-primer-harness#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/CardanSchool/tu-primer-harness.git" },
+  "keywords": ["product-management", "agent-skills", "harness", "hooks", "claude-code", "agents-md", "no-dependencies"],
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
